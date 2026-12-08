@@ -1,14 +1,21 @@
 {
- "week": 12,
- "fetched": "2026-12-02",
- "source": "Fallback: nflverse injuries_2026.csv, Week 12 final game-status report (NFL.com could not be read in this automated run). Offensive skill positions only. Week 13 report has no game statuses yet, so these statuses are from games already played and may be outdated.",
+ "week": 13,
+ "fetched": "2026-12-08",
+ "source": "Fallback: nflverse injuries_2026.csv, Week 13 final game-status report (NFL.com could not be read in this automated run). Offensive skill positions only. All Week 13 games are already final and the Week 14 report has no game statuses yet, so these statuses are from games already played and may be outdated.",
  "players": [
   {
-   "name": "Hunter Long",
-   "pos": "TE",
+   "name": "Bam Knight",
+   "pos": "RB",
+   "team": "ARI",
+   "injury": "Back",
+   "status": "Out"
+  },
+  {
+   "name": "Jeremiyah Love",
+   "pos": "RB",
    "team": "ARI",
    "injury": "Ankle",
-   "status": "Questionable"
+   "status": "Out"
   },
   {
    "name": "Carson Beck",
@@ -25,17 +32,17 @@
    "status": "Out"
   },
   {
+   "name": "Michael Penix Jr.",
+   "pos": "QB",
+   "team": "ATL",
+   "injury": "Back",
+   "status": "Questionable"
+  },
+  {
    "name": "Zachariah Branch",
    "pos": "WR",
    "team": "ATL",
    "injury": "Hamstring",
-   "status": "Out"
-  },
-  {
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "team": "BUF",
-   "injury": "Thumb",
    "status": "Questionable"
   },
   {
@@ -46,18 +53,18 @@
    "status": "Questionable"
   },
   {
-   "name": "Jonathon Brooks",
-   "pos": "RB",
-   "team": "CAR",
-   "injury": "Groin",
-   "status": "Questionable"
+   "name": "Colston Loveland",
+   "pos": "TE",
+   "team": "CHI",
+   "injury": "Knee",
+   "status": "Out"
   },
   {
-   "name": "Roschon Johnson",
-   "pos": "RB",
+   "name": "Hayden Large",
+   "pos": "TE",
    "team": "CHI",
-   "injury": "Ankle",
-   "status": "Out"
+   "injury": "Abdomen",
+   "status": "Questionable"
   },
   {
    "name": "Tee Higgins",
@@ -67,11 +74,18 @@
    "status": "Questionable"
   },
   {
-   "name": "Andrei Iosivas",
-   "pos": "WR",
+   "name": "Joe Burrow",
+   "pos": "QB",
    "team": "CIN",
-   "injury": "Thumb",
+   "injury": "Ankle",
    "status": "Questionable"
+  },
+  {
+   "name": "Malachi Corley",
+   "pos": "WR",
+   "team": "CLE",
+   "injury": "Quadricep",
+   "status": "Out"
   },
   {
    "name": "Denzel Boston",
@@ -79,6 +93,13 @@
    "team": "CLE",
    "injury": "Quadricep",
    "status": "Questionable"
+  },
+  {
+   "name": "KaVontae Turpin",
+   "pos": "WR",
+   "team": "DAL",
+   "injury": "Toe",
+   "status": "Out"
   },
   {
    "name": "Jake Ferguson",
@@ -95,18 +116,32 @@
    "status": "Out"
   },
   {
-   "name": "Tyler Badie",
-   "pos": "RB",
-   "team": "DEN",
-   "injury": "Thumb",
-   "status": "Questionable"
-  },
-  {
    "name": "Caleb Lohner",
    "pos": "TE",
    "team": "DEN",
    "injury": "Foot",
    "status": "Out"
+  },
+  {
+   "name": "RJ Harvey",
+   "pos": "RB",
+   "team": "DEN",
+   "injury": "Knee",
+   "status": "Questionable"
+  },
+  {
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "team": "DET",
+   "injury": "Back",
+   "status": "Out"
+  },
+  {
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "team": "GB",
+   "injury": "Glute",
+   "status": "Questionable"
   },
   {
    "name": "Josh Jacobs",
@@ -116,24 +151,24 @@
    "status": "Questionable"
   },
   {
-   "name": "Bo Melton",
+   "name": "Christian Watson",
    "pos": "WR",
    "team": "GB",
-   "injury": "Thigh",
+   "injury": "Concussion",
    "status": "Questionable"
   },
   {
-   "name": "Skyy Moore",
+   "name": "Matthew Golden",
    "pos": "WR",
    "team": "GB",
    "injury": "Ankle",
    "status": "Questionable"
   },
   {
-   "name": "Brevin Jordan",
-   "pos": "TE",
+   "name": "Nikko Remigio",
+   "pos": "WR",
    "team": "HOU",
-   "injury": "Finger",
+   "injury": "Concussion",
    "status": "Out"
   },
   {
@@ -144,31 +179,31 @@
    "status": "Out"
   },
   {
-   "name": "Andrew Ogletree",
-   "pos": "TE",
-   "team": "IND",
-   "injury": "Knee",
+   "name": "Tank Dell",
+   "pos": "WR",
+   "team": "HOU",
+   "injury": "Shoulder",
    "status": "Questionable"
   },
   {
-   "name": "Will Mallory",
-   "pos": "TE",
-   "team": "IND",
+   "name": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "team": "HOU",
    "injury": "Hamstring",
-   "status": "Out"
-  },
-  {
-   "name": "Seth McGowan",
-   "pos": "RB",
-   "team": "IND",
-   "injury": "Hamstring",
-   "status": "Out"
+   "status": "Questionable"
   },
   {
    "name": "Parker Washington",
    "pos": "WR",
    "team": "JAX",
    "injury": "Shoulder",
+   "status": "Out"
+  },
+  {
+   "name": "Brenton Strange",
+   "pos": "TE",
+   "team": "JAX",
+   "injury": "Concussion",
    "status": "Out"
   },
   {
@@ -179,23 +214,9 @@
    "status": "Out"
   },
   {
-   "name": "Noah Gray",
-   "pos": "TE",
+   "name": "Jalen Royals",
+   "pos": "WR",
    "team": "KC",
-   "injury": "Rib",
-   "status": "Questionable"
-  },
-  {
-   "name": "Kenneth Walker III",
-   "pos": "RB",
-   "team": "KC",
-   "injury": "Groin",
-   "status": "Out"
-  },
-  {
-   "name": "Terrance Ferguson",
-   "pos": "TE",
-   "team": "LA",
    "injury": "Ankle",
    "status": "Out"
   },
@@ -211,28 +232,35 @@
    "pos": "QB",
    "team": "LAC",
    "injury": "Concussion",
+   "status": "Questionable"
+  },
+  {
+   "name": "Derius Davis",
+   "pos": "WR",
+   "team": "LAC",
+   "injury": "Concussion",
    "status": "Out"
   },
   {
-   "name": "Keaton Mitchell",
+   "name": "Kimani Vidal",
    "pos": "RB",
    "team": "LAC",
    "injury": "Knee",
    "status": "Out"
   },
   {
+   "name": "Tre Harris",
+   "pos": "WR",
+   "team": "LAC",
+   "injury": "Back",
+   "status": "Questionable"
+  },
+  {
    "name": "Brenen Thompson",
    "pos": "WR",
    "team": "LAC",
    "injury": "Hamstring",
-   "status": "Doubtful"
-  },
-  {
-   "name": "Brock Bowers",
-   "pos": "TE",
-   "team": "LV",
-   "injury": "Ankle",
-   "status": "Questionable"
+   "status": "Out"
   },
   {
    "name": "Jared Wayne",
@@ -246,21 +274,21 @@
    "pos": "WR",
    "team": "MIN",
    "injury": "Thumb",
-   "status": "Out"
+   "status": "Questionable"
   },
   {
-   "name": "A.J. Brown",
+   "name": "Myles Price",
    "pos": "WR",
-   "team": "NE",
-   "injury": "Hamstring",
-   "status": "Out"
+   "team": "MIN",
+   "injury": "Groin",
+   "status": "Questionable"
   },
   {
    "name": "Romeo Doubs",
    "pos": "WR",
    "team": "NE",
    "injury": "Shoulder",
-   "status": "Out"
+   "status": "Questionable"
   },
   {
    "name": "Drake Maye",
@@ -270,31 +298,73 @@
    "status": "Out"
   },
   {
-   "name": "Noah Fant",
-   "pos": "TE",
+   "name": "Tyler Shough",
+   "pos": "QB",
    "team": "NO",
-   "injury": "Calf",
+   "injury": "Shoulder",
+   "status": "Out"
+  },
+  {
+   "name": "Malik Nabers",
+   "pos": "WR",
+   "team": "NYG",
+   "injury": "Heel",
    "status": "Questionable"
   },
   {
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "team": "NO",
+   "name": "Tyrone Tracy Jr.",
+   "pos": "RB",
+   "team": "NYG",
    "injury": "Hamstring",
+   "status": "Doubtful"
+  },
+  {
+   "name": "Cam Skattebo",
+   "pos": "RB",
+   "team": "NYG",
+   "injury": "Calf",
    "status": "Out"
   },
   {
-   "name": "Omar Cooper Jr.",
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "team": "PHI",
+   "injury": "Shoulder",
+   "status": "Out"
+  },
+  {
+   "name": "DeVonta Smith",
    "pos": "WR",
-   "team": "NYJ",
-   "injury": "Ankle",
-   "status": "Out"
+   "team": "PHI",
+   "injury": "Glute",
+   "status": "Questionable"
   },
   {
-   "name": "Ben Skowronek",
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "team": "PHI",
+   "injury": "Abdomen",
+   "status": "Doubtful"
+  },
+  {
+   "name": "Michael Pittman",
    "pos": "WR",
    "team": "PIT",
-   "injury": "Calf",
+   "injury": "Foot",
+   "status": "Questionable"
+  },
+  {
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "team": "PIT",
+   "injury": "Illness",
+   "status": "Questionable"
+  },
+  {
+   "name": "Jadarian Price",
+   "pos": "RB",
+   "team": "SEA",
+   "injury": "Knee",
    "status": "Out"
   },
   {
@@ -305,18 +375,18 @@
    "status": "Questionable"
   },
   {
-   "name": "Brock Purdy",
-   "pos": "QB",
+   "name": "Deebo Samuel Sr.",
+   "pos": "WR",
    "team": "SF",
-   "injury": "Ankle",
+   "injury": "Shoulder",
    "status": "Out"
   },
   {
-   "name": "Jordan Watkins",
-   "pos": "WR",
+   "name": "Mac Jones",
+   "pos": "QB",
    "team": "SF",
-   "injury": "Groin",
-   "status": "Out"
+   "injury": "Ankle",
+   "status": "Questionable"
   },
   {
    "name": "Jalen McMillan",
@@ -324,6 +394,41 @@
    "team": "TB",
    "injury": "Knee",
    "status": "Questionable"
+  },
+  {
+   "name": "Chimere Dike",
+   "pos": "WR",
+   "team": "TEN",
+   "injury": "Shoulder",
+   "status": "Out"
+  },
+  {
+   "name": "Carnell Tate",
+   "pos": "WR",
+   "team": "TEN",
+   "injury": "Shoulder",
+   "status": "Questionable"
+  },
+  {
+   "name": "Dyami Brown",
+   "pos": "WR",
+   "team": "WAS",
+   "injury": "Calf",
+   "status": "Questionable"
+  },
+  {
+   "name": "Luke McCaffrey",
+   "pos": "WR",
+   "team": "WAS",
+   "injury": "Neck",
+   "status": "Out"
+  },
+  {
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "team": "WAS",
+   "injury": "Knee",
+   "status": "Out"
   }
  ]
 }
